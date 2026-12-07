@@ -13,7 +13,7 @@ from loguru import logger
 logger.info('Import OK')
  
 output_folder = 'figures/'
-figure_name = 'figure_X'
+figure_name = 'figure_1'
  
 if not os.path.exists(output_folder):
     os.makedirs(output_folder)
