@@ -33,6 +33,12 @@ logger.info('Import OK')
 # editable in Inkscape. The named font must be installed wherever the file is
 # opened, hence Arial by name rather than a generic fallback.
 matplotlib.rcParams['svg.fonttype'] = 'none'
+# Make the SVG byte-reproducible. matplotlib otherwise stamps each file with
+# the time of writing and gives every clip path and marker a randomly salted
+# id, so re-running a script rewrites thousands of lines without changing the
+# artwork and every rebuild shows up as a spurious diff. A fixed salt pins the
+# ids; the date is dropped at savefig.
+matplotlib.rcParams['svg.hashsalt'] = 'figure_2'
 matplotlib.rcParams['font.family'] = 'sans-serif'
 matplotlib.rcParams['font.sans-serif'] = ['Arial', 'DejaVu Sans']
 
@@ -125,7 +131,8 @@ add_panel_labels([axA, axB, axC], ['A', 'B', 'C'], fig)
 # Saved without bbox_inches='tight', which would crop to whatever the artists
 # span and so change the canvas size whenever a label moves. Writing the
 # figsize verbatim gives a fixed double-column width that other figures match.
-plt.savefig(f'{output_folder}{figure_name}.svg', transparent=True, dpi=1000)
+plt.savefig(f'{output_folder}{figure_name}.svg', transparent=True, dpi=1000,
+            metadata={'Date': None})
 plt.savefig(f'{output_folder}{figure_name}.png', transparent=True, dpi=1000)
 plt.show()
 
