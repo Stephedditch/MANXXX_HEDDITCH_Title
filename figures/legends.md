@@ -194,52 +194,53 @@ and each HERV-K construct, or EGFP as a negative control. Channels are the
 transfected protein, the mScarlet reporter, and the merge with Hoechst.
 Scale bar 100 um.
 
-**C** Reporter signal per cell. The ridge plot gives the distribution on a
-log axis, with the reporter-positive threshold dashed; the bar plot gives
-the mean per condition, with the three independently transfected wells as
-points. Mean reporter intensity is 103.8 (Gag), 109.2 (Pro), 110.7 (Pol) and
-111.4 (Env) against 82.5 for EGFP.
+**C** Distribution of reporter signal per cell, on a log axis. The black
+dashed line is the EGFP mean (82.5 AU) and the red dashed line the
+reporter-positive threshold (117.4 AU) used in E. Every construct shifts the
+whole population to the right of the control. The axis is truncated at 450
+AU; under 0.4 % of cells lie beyond it.
 
-**D** Proportion of reporter-positive cells, scored against a threshold of
+**D** Mean reporter intensity per condition: 103.8 (Gag), 109.2 (Pro), 110.7
+(Pol) and 111.4 (Env) against 82.5 for EGFP (dashed line). Bars are the mean
+of the three independently transfected wells, shown as points.
+
+**E** Proportion of reporter-positive cells, scored against a threshold of
 the EGFP median plus 2 x MAD (117.4 AU). 21.8 % (Gag), 22.9 % (Pro), 20.8 %
 (Pol) and 24.1 % (Env) of cells are positive, against 2.0 % for EGFP: a ten-
 to twelve-fold increase. Bars are the mean of the three wells, shown as
 points.
 
-**E** Spearman correlation between construct expression and reporter signal
-in the same cell. Gag (rho = +0.21), Pro (+0.24) and Pol (+0.32) show
-reporter activation that rises with expression; Env does not (+0.01, ns)
-despite producing the largest response in C and D.
-
 Throughout, n = 853 (Gag), 818 (Pro), 633 (Pol), 761 (Env) and 2391 (EGFP)
 cells from three independently transfected wells per condition. Significance
-in C and D is Welch's t-test on the three well means; in E it is the
-Spearman correlation against zero. * p < 0.05, ** p < 0.01, *** p < 0.001,
-**** p < 0.0001; ns, not significant.
+in C is a two-sample Kolmogorov-Smirnov test against EGFP; in D and E it is
+Welch's t-test on the three well means. * p < 0.05, ** p < 0.01, *** p <
+0.001, **** p < 0.0001; ns, not significant.
 
 ### Notes for the authors (not for publication)
 
 - **This experiment replicates properly and figure 3 does not.** Three
-  independent wells per condition, so C and D are tested on well means
+  independent wells per condition, so D and E are tested on well means
   rather than on pooled cells. Worth saying so explicitly in the methods,
   and worth considering whether the mislocalisation experiment should be
   repeated to the same standard.
-- Panel C's intensity test leaves **Pol non-significant (p = 0.076)** while
-  panel D's count test makes it significant (p = 0.011). That is the
+- Panel D's intensity test leaves **Pol non-significant (p = 0.076)** while
+  panel E's count test makes it significant (p = 0.011). That is the
   expected behaviour of a switch-like reporter: a minority of brightly
-  positive cells moves a count much more cleanly than it moves a mean. D is
-  the better primary statistic; C is shown because it is the raw quantity.
-- **Env is the inconsistency to explain.** It gives the strongest reporter
-  response of the four, yet alone shows no expression-dependence (E). In
-  figure 3 the pattern is exactly inverted: Env was the only construct whose
-  mislocalisation tracked expression. Either the two readouts are driven by
-  different properties of Env, or one of the two correlations is an
-  artefact of its segmentation.
-- Panel E's asterisks test each rho against zero, not against EGFP. EGFP
-  reaches **** on rho = +0.10 purely because it has 2391 cells, so the
-  asterisks there report sample size as much as effect size. The constructs'
-  rho values (0.21-0.32) are what distinguish them from the control, not
-  their p-values.
+  positive cells moves a count much more cleanly than it moves a mean. E is
+  the better primary statistic; D is shown because it is the raw quantity.
+- **Panel C's KS test is pseudoreplicated** and should be read as
+  descriptive. It runs on pooled cells (p = 7e-60 to 4e-31), so its
+  asterisks report cell number as much as effect size; the three-well tests
+  in D and E are the ones that carry the claim. Either say so in the
+  methods, or drop C's asterisks and let the lines do the work.
+- There is deliberately **no expression-correlation panel**, the counterpart
+  of figure 3's panel E. The reporter is a switch rather than a titration:
+  splicing either fails in a cell or it does not, so reporter signal is not
+  expected to scale with how much construct that cell is making. For the
+  record, the correlations that panel would have shown were rho = +0.21
+  (Gag), +0.24 (Pro), +0.32 (Pol) and +0.01 (Env, ns) — note that Env gives
+  the strongest response yet alone shows no expression-dependence, the exact
+  inverse of its behaviour in figure 3.
 - The well map carries a sixth condition labelled `2` (plate 2, wells
   A1/B1/C1) that nothing in the experiment identifies. It sits between the
   control and the constructs (8.2 % positive, well mean 89.3, ns), and is
