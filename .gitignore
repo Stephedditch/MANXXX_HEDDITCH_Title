@@ -25,3 +25,21 @@ archive/*
 versions/*
 /.luarc.json
 .DS_Store*
+
+# cached SVG panel rasterisations (src/utilities/panel_images.py)
+.render-cache/
+
+# python bytecode
+__pycache__/
+*.pyc
+
+# Raw microscopy. These live in OneDrive and in the per-experiment repos that
+# are tracked here as gitlinks; the figure scripts read only the derived
+# artwork and result CSVs, never these. EXP-JLH128 is called out by name
+# because, unlike the other experiments, it is a plain folder rather than its
+# own repository, so nothing else would keep its ~790 MB out of history.
+data_and_resources/Figure 1/EXP-JLH128_roHERV-immunofluorescence/
+*.lif
+*.lifext
+*.tif
+*.tiff
